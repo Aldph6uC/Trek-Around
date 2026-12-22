@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trek Around - Admin Dashboard</title>
+    <link rel="stylesheet" href="Admin.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h2>Trek <span>Around</span></h2>
+    <div class="admin-info">
+        <span>Admin Panel</span>
+        <a href="index.html">Logout</a>
+    </div>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h3>ADMIN MENU</h3>
+        <a href="Admin.html" class="active">Dashboard</a>
+        <a href="ManageUsers.html">Manage Users</a>
+        <a href="ManagePackages.html">Manage Packages</a>
+        <a href="ManageBookings.html">Manage Bookings</a>
+        <a href="Payments.html">Payments</a>
+        <a href="Reports.html">Reports</a>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Dashboard Overview</h1>
+        <p class="welcome">Welcome back, Admin!</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <h2>250</h2>
+                <p>Registered Customers</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Bookings</h3>
+                <h2>120</h2>
+                <p>Trekking Reservations</p>
+            </div>
+
+            <div class="card">
+                <h3>Packages</h3>
+                <h2>15</h2>
+                <p>Available Packages</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <h2>₹45,000</h2>
+                <p>Sample Revenue</p>
+            </div>
+
+        </div>
+
+        <section class="recent">
+            <h2>Recent Bookings</h2>
+
+            <table>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Customer</th>
+                    <th>Package</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>BK001</td>
+                    <td>Arun</td>
+                    <td>Mountain Trek</td>
+                    <td class="confirmed">Confirmed</td>
+                </tr>
+
+                <tr>
+                    <td>BK002</td>
+                    <td>Priya</td>
+                    <td>Forest Trek</td>
+                    <td class="pending">Pending</td>
+                </tr>
+
+                <tr>
+                    <td>BK003</td>
+                    <td>Rahul</td>
+                    <td>Hill Trek</td>
+                    <td class="confirmed">Confirmed</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

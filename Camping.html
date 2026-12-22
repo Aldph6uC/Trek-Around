@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Camping Package - Trek Around</title>
+        <link rel="stylesheet" href="package.css">
+        <link rel="stylesheet" href="app.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="home.html" class="brand">Trek Around</a>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="adventures.html">Packages</a>
+            </nav>
+        </header>
+        <section class="package-hero" style="background-image: url(img.png/Camping01.jpg);" data-package-detail="Camping">
+            <div class="hero-content">
+            <a href="adventures.html" class="back-link">&Larr; Back to Adventures</a>
+            <h1 data-package-name>Camping Adventure</h1>
+            <p data-package-description>Experience the great outdoors with our immersive camping trip.</p>
+            </div>
+        </section>
+        <main class="details-container">
+            <div class="info-card">
+                <h2>Package Overview</h2>
+                <p data-package-description>Enjoy a night under the stars with our guided camping experience, complete with campfire activities and nature exploration.</p>
+                <div class="highlights">
+                    <div class="highlight-box"><span>Duration</span><strong data-package-duration>2 Days</strong></div>
+                    <div class="highlight-box"><span>Difficulty</span><strong data-package-difficulty>Easy</strong></div>
+                    <div class="highlight-box"><span>Location</span><strong data-package-location>Forest Area</strong></div>
+                </div>
+                <h2>What's Included</h2>
+                <ul class="included-list">
+                    <li>&#10003; Tent, sleeping bag, and camping gear</li>
+                    <li>&#10003; Guided nature walks and campfire activities</li>
+                    <li>&#10003; Meals and refreshments provided</li>
+                </ul>
+            </div>
+            <aside class="price-card">
+                <div class="price-label">Starting from</div>
+                <div class="price-amount"><span data-package-price>₹1,499</span> <span>/ person</span></div>
+                <form class="booking-form" id="bookingForm"><label for="participants">Participants</label><input id="participants" name="participants" type="number" min="1" max="20" value="1" required><p class="form-message" data-message hidden></p><button class="book-btn" type="submit">Book this package</button></form>
+            </aside>
+        </main>
+        <script src="app.js" defer></script>
+    </body>
+</html>

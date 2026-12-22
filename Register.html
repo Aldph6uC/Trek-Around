@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account - Trek Around</title>
+  <link rel="stylesheet" href="Register.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="home.html" class="brand">Trek Around</a>
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="adventures.html">Adventures</a>
+    </nav>
+  </header>
+
+  <main class="register-grid">
+    <section class="image-panel">
+      <img src="img.png/Regimg01.jpg" alt="Hikers climbing a rocky mountain trail">
+      <div class="image-overlay">
+        <h2>Trek Around</h2>
+        <p>Your next trail starts here.</p>
+      </div>
+    </section>
+
+    <section class="form-panel">
+      <h1>Register for The Adventure</h1>
+      <form id="registerForm" class="register-form">
+        <p class="form-message" data-message hidden></p>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" minlength="2" maxlength="80" autocomplete="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+        <label for="password">Password (at least 10 characters):</label>
+        <input type="password" id="password" name="password" minlength="10" maxlength="128" autocomplete="new-password" required>
+        <label for="confirmPassword">Confirm password:</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" minlength="10" maxlength="128" autocomplete="new-password" required>
+        <button type="submit">Create account</button>
+        <p class="form-note">Your password is securely hashed on the server. <a href="index.html">Already registered? Sign in</a></p>
+      </form>
+    </section>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

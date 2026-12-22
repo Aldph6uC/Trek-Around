@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Packages - Trek Around</title>
+    <link rel="stylesheet" href="AdminPages.css">
+</head>
+<body data-admin-page="packages">
+
+<header class="admin-header">
+    <div class="logo">Trek <span>Around</span></div>
+    <a href="index.html" data-admin-logout>Logout</a>
+</header>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h3>ADMIN MENU</h3>
+        <a href="Admin.html">Dashboard</a>
+        <a href="ManageUsers.html">Manage Users</a>
+        <a href="ManagePackages.html" class="active">Manage Packages</a>
+        <a href="ManageBookings.html">Manage Bookings</a>
+        <a href="Payments.html">Payments</a>
+        <a href="Reports.html">Reports</a>
+    </aside>
+
+    <main class="content">
+        <h1 class="page-title">Manage Packages</h1>
+        <p class="page-subtitle">Manage trekking packages and prices.</p>
+
+        <div class="stats">
+            <div class="stat-card"><p>Total Packages</p><h2 data-stat="packages">—</h2></div>
+            <div class="stat-card"><p>Available Packages</p><h2 data-stat="available">—</h2></div>
+            <div class="stat-card"><p>Unavailable Packages</p><h2 data-stat="unavailable">—</h2></div>
+        </div>
+        <p class="notice" data-notice hidden></p>
+
+        <section class="table-panel">
+            <div class="panel-heading">
+                <h2>Trekking Packages</h2>
+                <input class="search" type="search" data-search placeholder="Search packages...">
+                <button class="btn" type="button" data-add-package>+ Add Package</button>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead><tr>
+                        <th>Package ID</th>
+                        <th>Package Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Duration</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr></thead>
+                    <tbody data-packages></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+<dialog id="packageDialog" class="package-dialog">
+    <form method="dialog" novalidate>
+        <h2 data-dialog-title>Add trekking package</h2>
+        <label>Package name<input name="name" minlength="2" maxlength="100" required></label>
+        <label>Category<select name="category" required><option>Trekking</option><option>Camping</option><option>Rafting</option><option>Climbing</option></select></label>
+        <label>Description<textarea name="description" minlength="10" maxlength="700" required></textarea></label>
+        <div class="form-grid"><label>Duration<input name="duration" required></label><label>Difficulty<input name="difficulty" required></label><label>Location<input name="location" required></label><label>Price (₹)<input name="price" type="number" min="1" max="10000000" required></label></div>
+        <label>Image path (existing image in img.png/)<input name="image" placeholder="img.png/Trekking02.jpg" required></label>
+        <label class="check-label"><input name="available" type="checkbox" checked> Available to customers</label>
+        <div class="dialog-actions"><button class="btn" type="submit">Save package</button><button class="btn btn-secondary" type="button" onclick="document.querySelector('#packageDialog').close()">Cancel</button></div>
+    </form>
+</dialog>
+<script src="admin.js" defer></script>
+</body>
+</html>

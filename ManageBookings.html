@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Bookings - Trek Around</title>
+    <link rel="stylesheet" href="AdminPages.css">
+</head>
+<body data-admin-page="bookings">
+
+<header class="admin-header">
+    <div class="logo">Trek <span>Around</span></div>
+    <a href="index.html" data-admin-logout>Logout</a>
+</header>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h3>ADMIN MENU</h3>
+        <a href="Admin.html">Dashboard</a>
+        <a href="ManageUsers.html">Manage Users</a>
+        <a href="ManagePackages.html">Manage Packages</a>
+        <a href="ManageBookings.html" class="active">Manage Bookings</a>
+        <a href="Payments.html">Payments</a>
+        <a href="Reports.html">Reports</a>
+    </aside>
+
+    <main class="content">
+        <h1 class="page-title">Manage Bookings</h1>
+        <p class="page-subtitle">View and manage customer trekking reservations.</p>
+
+        <div class="stats">
+            <div class="stat-card"><p>Total Bookings</p><h2 data-stat="bookings">—</h2></div>
+            <div class="stat-card"><p>Confirmed</p><h2 data-stat="confirmed">—</h2></div>
+            <div class="stat-card"><p>Pending payment</p><h2 data-stat="pending">—</h2></div>
+        </div>
+        <p class="notice" data-notice hidden></p>
+
+        <section class="table-panel">
+            <div class="panel-heading">
+                <h2>Booking Records</h2>
+                <input class="search" type="search" placeholder="Search bookings...">
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead><tr>
+                        <th>Booking ID</th>
+                        <th>Customer</th>
+                        <th>Email</th>
+                        <th>Package</th>
+                        <th>People</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr></thead>
+                    <tbody data-bookings></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="admin.js" defer></script>
+</body>
+</html>

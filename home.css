@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(rgba(14, 13, 13, 0.25), rgba(0, 0, 0, 0.45)),
+              url('img.png/09a9b90d45160d6d0ed5494f86f3e982.jpg') no-repeat center center/cover;
+  color: #e28b3a;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-bar {
+  width: 100%;
+  padding: 36px 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.brand {
+  color: #f96815;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.contact-info {
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 2.2;
+}
+
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 64px 60px;
+  max-width: 680px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #000000;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-orange {
+  background-color: #e26d0e;
+}
+
+.btn-white {
+  background-color: #0a080800;
+}
+body {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.45)),
+              url('img.png/09a9b90d45160d6d0ed5494f86f3e982.jpg') no-repeat center center/cover;
+
+}

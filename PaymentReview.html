@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trek Around - Payment Review</title>
+    <link rel="stylesheet" href="Payment.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="brand">Trek <span>Around</span></a>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="trekking.html">Packages</a>
+    </nav>
+</header>
+
+<main class="review-container">
+
+    <div class="review-heading">
+        <div class="success-icon">✓</div>
+        <h1>Payment Review</h1>
+        <p>Booking and demo transaction details from your account.</p>
+    </div>
+
+    <section class="review-card" data-review>
+
+        <div class="review-status">
+            <span>Payment Status</span>
+            <strong data-review-status>Loading…</strong>
+        </div>
+
+        <h2>Booking Details</h2>
+
+        <div class="review-row">
+            <span>Booking Reference</span>
+            <strong data-review-booking-id>--</strong>
+        </div>
+
+        <div class="review-row">
+            <span>Package Name</span>
+            <strong data-review-package-name>--</strong>
+        </div>
+
+        <div class="review-row">
+            <span>Booking Date</span>
+            <strong data-review-booking-date>--</strong>
+        </div>
+        <div class="review-row"><span>Participants</span><strong data-review-participants>--</strong></div>
+
+        <h2 class="section-heading">Payment Details</h2>
+
+        <div class="review-row">
+            <span>Payment Method</span>
+            <strong data-review-payment-method>--</strong>
+        </div>
+
+        <div class="review-row">
+            <span>UPI Application</span>
+            <strong data-review-upi-app>--</strong>
+        </div>
+
+        <div class="review-row grand-total">
+            <span>Total Amount</span>
+            <strong data-review-total-amount>--</strong>
+        </div>
+
+        <div class="demo-warning">
+            Demo payment only. No money has been transferred and this is not a verified real payment.
+        </div>
+
+        <div class="review-actions">
+            <button onclick="window.print()" class="print-button">Print Review</button>
+        </div>
+
+    </section>
+
+    <a href="home.html" class="home-link">← Back to Home</a>
+
+</main>
+
+<script src="app.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payments - Trek Around Admin</title>
+    <link rel="stylesheet" href="AdminPages.css">
+</head>
+
+<body data-admin-page="payments">
+
+<header class="admin-header">
+    <div class="logo">Trek <span>Around</span></div>
+    <a href="index.html" data-admin-logout>Logout</a>
+</header>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h3>ADMIN MENU</h3>
+
+        <a href="Admin.html">Dashboard</a>
+        <a href="ManageUsers.html">Manage Users</a>
+        <a href="ManagePackages.html">Manage Packages</a>
+        <a href="ManageBookings.html">Manage Bookings</a>
+        <a href="Payments.html" class="active">Payments</a>
+        <a href="Reports.html">Reports</a>
+    </aside>
+
+    <main class="content">
+
+        <h1 class="page-title">Payment Management</h1>
+
+        <p class="page-subtitle">
+            Monitor and manage customer payment transactions.
+        </p>
+
+        <div class="stats">
+            <div class="stat-card"><p>Total Transactions</p><h2 data-stat="transactions">—</h2></div>
+            <div class="stat-card"><p>Recorded demo amount</p><h2 data-stat="revenue">—</h2></div>
+            <div class="stat-card"><p>UPI apps used</p><h2 data-stat="methods">—</h2></div>
+        </div>
+        <p class="notice" data-notice hidden></p>
+
+        <section class="table-panel">
+
+            <div class="panel-heading">
+                <h2>Payment Transactions</h2>
+
+                <input
+                    type="search"
+                    id="searchPayment"
+                    class="search"
+                    data-search
+                    placeholder="Search payment..."
+                >
+            </div>
+
+            <div class="table-wrap">
+
+                <table id="paymentTable">
+
+                    <thead><tr>
+                            <th>Payment ID</th>
+                            <th>Customer</th>
+                            <th>Booking ID</th>
+                            <th>Payment Method / UPI App</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                    </tr></thead>
+
+                    <tbody data-payments></tbody>
+
+                </table>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="admin.js" defer></script>
+
+</body>
+</html>

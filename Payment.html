@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trek Around - Payment</title>
+    <link rel="stylesheet" href="Payment.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="brand">Trek <span>Around</span></a>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="adventures.html">Packages</a>
+        <a href="index.html" data-logout>Logout</a>
+    </nav>
+</header>
+
+<main class="payment-container">
+
+    <section class="payment-left">
+        <h1>Complete Your Payment</h1>
+        <p class="subtitle">Secure demo checkout. No real money is transferred.</p>
+        <form class="payment-card" id="paymentForm">
+            <h2>Payment Method</h2>
+            <div class="upi-section">
+                <h3>Choose a demo UPI app</h3>
+
+                <div class="upi-apps">
+                    <label>
+                        <input type="radio" name="provider" value="Google Pay" checked>
+                        Google Pay
+                    </label>
+
+                    <label>
+                        <input type="radio" name="provider" value="PhonePe">
+                        PhonePe
+                    </label>
+
+                    <label>
+                        <input type="radio" name="provider" value="Paytm">
+                        Paytm
+                    </label>
+                </div>
+
+                <p class="demo-note">
+                    Demo only: no UPI ID, bank details, or payment credentials are requested or stored.
+                </p>
+            </div>
+            <p class="form-message" data-message hidden></p>
+            <button type="submit" class="pay-button">Record demo payment</button>
+        </form>
+
+        <a href="adventures.html" class="back-link">← Back to packages</a>
+    </section>
+
+    <aside class="summary-card">
+        <h2>Booking Summary</h2>
+
+        <div class="summary-image">
+            <img src="img.png/mountaintrekking.jpg" alt="Trekking landscape">
+        </div>
+
+        <h3 data-payment-package>Loading booking…</h3>
+
+        <div class="summary-row">
+            <span>Booking reference</span>
+            <strong data-booking-id>—</strong>
+        </div>
+
+        <div class="summary-row">
+            <span>Participants</span>
+            <strong data-payment-people>—</strong>
+        </div>
+
+        <div class="summary-row total">
+            <span>Total Amount</span>
+            <strong data-payment-amount>—</strong>
+        </div>
+
+        <p class="secure-note">Demo transaction · Not real payment processing</p>
+    </aside>
+
+</main>
+
+<script src="app.js" defer></script>
+
+</body>
+</html>

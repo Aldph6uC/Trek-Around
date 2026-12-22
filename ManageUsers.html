@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Users - Trek Around</title>
+    <link rel="stylesheet" href="AdminPages.css">
+</head>
+<body data-admin-page="users">
+
+<header class="admin-header">
+    <div class="logo">Trek <span>Around</span></div>
+    <a href="index.html" data-admin-logout>Logout</a>
+</header>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h3>ADMIN MENU</h3>
+        <a href="Admin.html">Dashboard</a>
+        <a href="ManageUsers.html" class="active">Manage Users</a>
+        <a href="ManagePackages.html">Manage Packages</a>
+        <a href="ManageBookings.html">Manage Bookings</a>
+        <a href="Payments.html">Payments</a>
+        <a href="Reports.html">Reports</a>
+    </aside>
+
+    <main class="content">
+        <h1 class="page-title">Manage Users</h1>
+        <p class="page-subtitle">View and manage registered customers.</p>
+
+        <div class="stats">
+            <div class="stat-card"><p>Total Users</p><h2 data-stat="users">—</h2></div>
+            <div class="stat-card"><p>Active Users</p><h2 data-stat="active">—</h2></div>
+            <div class="stat-card"><p>New Users (30 days)</p><h2 data-stat="new">—</h2></div>
+        </div>
+        <p class="notice" data-notice hidden></p>
+
+        <section class="table-panel">
+            <div class="panel-heading">
+                <h2>Customer Information</h2>
+                <input class="search" type="search" data-search placeholder="Search users...">
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead><tr>
+                        <th>User ID</th>
+                        <th>Customer Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Joined</th>
+                        <th>Action</th>
+                    </tr></thead>
+                    <tbody data-users></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="admin.js" defer></script>
+</body>
+</html>

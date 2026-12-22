@@ -1,0 +1,51 @@
+/* Shared Trek Around customer UI refinements */
+:root { --navy:#172b3a; --navy-2:#20394b; --orange:#ed8b2d; --ink:#233442; --muted:#6b7a86; --surface:#fff; }
+body { color:var(--ink); }
+a,button,input,select { -webkit-tap-highlight-color:transparent; }
+.form-message { margin:14px 0; padding:12px 14px; border-radius:8px; line-height:1.45; }
+.form-message[hidden] { display:none; }
+.form-message.error { background:#fff0ee; color:#a83224; border:1px solid #f4c3bc; }
+.form-message.success { background:#e9f8ef; color:#17663a; border:1px solid #bde8cc; }
+.login-box, .form-panel, .payment-card, .summary-card, .review-card { box-shadow:0 18px 55px rgba(13,31,45,.13); }
+.login-box { width:min(440px,calc(100% - 32px)); padding:38px; background:rgba(255,255,255,.94); border:1px solid rgba(255,255,255,.7); }
+.login-box h2 { color:var(--navy); font-size:26px; }
+.login-box .field input { padding:13px 12px; background:#f7f9fb; border:1px solid #dce4e9; }
+.btn-login { padding:13px; border:0; border-radius:7px; color:#fff; background:var(--orange); font-weight:700; cursor:pointer; }
+.auth-links { margin-top:18px; text-align:center; color:var(--muted); line-height:1.9; }
+.auth-links a { color:#b85f12; font-weight:700; }
+.register-grid { border-radius:16px; overflow:hidden; box-shadow:0 18px 55px rgba(0,0,0,.2); }
+.register-form input { height:46px; border-radius:7px; }
+.register-form button { border-radius:7px; background:var(--orange); }
+.top-bar { align-items:center; background:rgba(12,30,44,.78); padding:22px clamp(20px,6vw,76px); color:#fff; }
+.top-bar .brand { color:#fff; font-size:24px; text-decoration:none; }
+.contact-info { display:flex; align-items:center; gap:20px; color:#fff; }
+.hero { padding-left:clamp(24px,8vw,110px); }
+.hero h1 { color:white; text-shadow:0 3px 20px #000; }
+.cta-buttons .btn-orange { color:#fff; }
+.cta-buttons .btn-white { border:1px solid #fff; background:#fff; color:var(--navy); }
+.container { max-width:1180px; }
+.adventure-nav { display:flex; justify-content:space-between; gap:18px; margin-bottom:22px; }
+.adventure-nav a { color:#fff; font-weight:700; text-decoration:none; }
+.adventure-nav a:first-child { margin-right:auto; font-size:20px; color:#ffc27b; }
+.back-btn { margin-bottom:30px; }
+.cards-grid { grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); }
+.package-card { color:var(--ink); }
+.package-card-content { padding:4px 18px 20px; }
+.package-card-content h2 { font-size:19px; margin:9px 0; }
+.package-card-content p { min-height:48px; color:var(--muted); font-size:14px; line-height:1.5; }
+.package-card-content strong { display:block; margin-top:15px; color:#a84e0b; }
+.package-category { display:inline-block; margin-top:14px; padding:5px 9px; border-radius:20px; background:#fff0df; color:#a84e0b; font-size:12px; font-weight:700; }
+.navbar { background:var(--navy); }
+.navbar nav a { color:#fff; }
+.navbar .nav-links a { color:#fff; }
+.navbar nav a:hover { color:#ffc27b; }
+.brand { color:#fff; }
+.details-container { padding-bottom:30px; }
+.info-card,.price-card { box-shadow:0 10px 30px rgba(13,31,45,.08); }
+.price-amount { color:var(--navy); }
+.book-btn { background:var(--orange); cursor:pointer; border:0; }
+.book-btn:hover { background:#d97519; }
+.booking-form { margin-top:18px; display:grid; gap:10px; }
+.booking-form label { font-weight:700; }
+.booking-form input { width:100%; padding:12px; border:1px solid #d5dde3; border-radius:7px; }
+@media(max-width:650px) { .top-bar,.contact-info { flex-direction:column; gap:8px; text-align:center; } .hero { padding:35px 24px; } .hero h1 { font-size:42px; } .navbar { padding:14px 20px; height:auto; min-height:68px; } .register-grid { padding:20px; } }

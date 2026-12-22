@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Trek Around</title>
+    <link rel="stylesheet" href="AdminPages.css">
+</head>
+<body data-admin-page="reports">
+
+<header class="admin-header">
+    <div class="logo">Trek <span>Around</span></div>
+    <a href="index.html" data-admin-logout>Logout</a>
+</header>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h3>ADMIN MENU</h3>
+        <a href="Admin.html">Dashboard</a>
+        <a href="ManageUsers.html">Manage Users</a>
+        <a href="ManagePackages.html">Manage Packages</a>
+        <a href="ManageBookings.html">Manage Bookings</a>
+        <a href="Payments.html">Payments</a>
+        <a href="Reports.html" class="active">Reports</a>
+    </aside>
+
+    <main class="content">
+        <h1 class="page-title">Reports & Analytics</h1>
+        <p class="page-subtitle">Overview of Trek Around website performance.</p>
+
+        <div class="stats">
+            <div class="stat-card"><p>Total Customers</p><h2 data-stat="users">—</h2></div>
+            <div class="stat-card"><p>Total Bookings</p><h2 data-stat="bookings">—</h2></div>
+            <div class="stat-card"><p>Recorded demo payments</p><h2 data-stat="revenue">—</h2></div>
+        </div>
+        <p class="notice" data-notice hidden></p>
+
+        <div class="report-grid">
+            <div class="report-card">
+                <h3>Most Popular Package</h3>
+                <ul data-popular></ul>
+            </div>
+
+            <div class="report-card">
+                <h3>Booking Performance</h3>
+                <h2 data-stat="confirmed">— confirmed</h2>
+                <p>Bookings with confirmed status</p>
+            </div>
+
+            <div class="report-card">
+                <h3>Payment Summary</h3>
+                <h2 data-stat="revenue">—</h2>
+                <p>Demo transactions only; no real revenue is collected</p>
+            </div>
+
+            <div class="report-card">
+                <h3>Customer Growth</h3>
+                <h2 data-stat="users">—</h2>
+                <p>Registered customer accounts</p>
+            </div>
+        </div>
+    </main>
+</div>
+<script src="admin.js" defer></script>
+</body>
+</html>
